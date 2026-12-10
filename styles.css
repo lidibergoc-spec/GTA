@@ -1,0 +1,76 @@
+*{margin: 0; 
+box-sizing: border-box;
+font-family: 'Bangers', system-ui;
+}
+
+body{
+    background-image: url("img/background2.jpg");
+    background-size: cover;
+}
+
+.nome{
+    color: #ff3cac;
+    text-align: center;
+    font-size: 200px;
+    position: absolute;
+    bottom: 400px;
+    width: 100%;
+}
+
+.personagem{
+    position: absolute;
+    bottom: 0;
+    margin:auto;
+    left: 0;
+    right: 0;
+    height: 500px;
+}
+
+.textos{
+    position: absolute;
+    bottom: 40px;
+    left: 40px;
+}
+
+.etiqueta{
+    color: #ffd319;
+    font-size: 26px;
+    margin-bottom: 08px;
+}
+
+h2{
+    color: #ffffff;
+    font-size: 64px;
+}
+
+.descricao{
+    color: #ffffff;
+    font-size: 15px;
+}
+
+.botoes{
+    position: absolute;
+    bottom: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    gap: 20px;
+}
+
+.avatar{
+    background-color: #ffd319;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: top;
+    border: 2px solid #ffffff;
+    gap: 20px;
+}
+
+.voce{
+    background-color: #ffd319;
+    padding: 18px;
+    border-radius: 50%;
+}
